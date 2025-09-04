@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CNN Clone - Article</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>CNN Clone</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>Big Breaking News Headline</h2>
+      <p>This is the full article content. Here you can write long text about the news...</p>
+      <h3>Related News</h3>
+      <ul>
+        <li><a href="article.html">Another related article</a></li>
+        <li><a href="article.html">Second related article</a></li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>

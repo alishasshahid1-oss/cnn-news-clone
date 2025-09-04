@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CNN Clone - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>CNN Clone</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="featured">
+      <h2>Featured News</h2>
+      <article>
+        <h3><a href="article.html">Big Breaking News Headline</a></h3>
+        <p>This is a short description of the latest breaking news...</p>
+      </article>
+    </section>
+
+    <section class="categories">
+      <h2>Categories</h2>
+      <ul>
+        <li><a href="categories.html">World</a></li>
+        <li><a href="categories.html">Sports</a></li>
+        <li><a href="categories.html">Technology</a></li>
+        <li><a href="categories.html">Entertainment</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
